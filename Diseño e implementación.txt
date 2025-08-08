@@ -1,0 +1,14 @@
+DISEÑO E IMPLEMENTACIÓN
+
+Para el desarrollo de este trabajo primero pense un diseño de programa;
+Luego, cree el proyecto en VB donde fui agregando labels, textbox, buttons entre otros;
+Opte por crear un "Login" para la persona que vaya a utilizar el programa;
+Al ingresar a lo que más importancia le di, fue que sea fácil y practico de usar según lo que el usuario desee realizar;
+Coloque 3 buttons: Registrar moto, Alta de motos y Patentes.
+Al presionar "Registrar moto" abrira un nuevo formulario que permitira registrar la moto ingresando su patente, marca y modelo, no coloque un textbox porque se supone que la persona que ingreso es la que registra la moto;
+"Alta de motos" utilizado para cuando una moto salio del taller ya revisada y reparada
+"Patentes", compara que una patente no esté asociada a 2 motos.
+Además contiene un button que es para cerrar.
+
+Mi experiencia en este trabajo no fue facil, pero me dejo una buena enseñanza de como utilizar VB para futuros proyectos y saber que contiene muchas opciones para trabajar.
+Con respecto a la base de datos fue la primera vez que utilizo SQLite, me costó un poco instalar y utilizar la interfaz que encontre en internet, tuve que crear las tablas una por una pero creo que lo logré de manera exitosa.
